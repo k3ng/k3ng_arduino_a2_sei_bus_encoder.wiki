@@ -22,3 +22,4 @@ This library implements the following protocol commands and requests:
 
 Sample code is provided.
 
+Support can be found on the [Radio Artisan group](https://groups.yahoo.com/neo/groups/radioartisan/info).
